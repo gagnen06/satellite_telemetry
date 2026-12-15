@@ -13,8 +13,16 @@ A modular Python prototype demonstrating systems integration, verification, and 
 
 ## Setup & Execution
 
-1. Install dependencies:
+1. Clone the repository:
    ```bash
-   pip install -r requirements.txtgit remote add origin https://github.com/gagnen06/satellite_telemetry.git
-git branch -M main
-git push -u origin main
+   git clone https://github.com/gagnen06/satellite_telemetry.git
+   cd satellite_telemetry
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the simulation pipeline:
+   ```bash
+   python main.py
+   ```
