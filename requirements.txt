@@ -1,0 +1,4 @@
+skyfield>=1.46
+sgp4>=2.21
+certifi>=2024.2.2
+matplotlib>=3.8
